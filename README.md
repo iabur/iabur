@@ -1,6 +1,6 @@
 # Iabur Rahman
 
-**Senior Software Engineer at Technonext Software Ltd**  
+**Senior Software Engineer at US-Bangla Airlines**  
 Java Microservices · FinTech · Distributed Systems  
 Dhaka, Bangladesh
 
@@ -12,10 +12,10 @@ I build Java and Spring Boot microservices for banking, financial services and r
 
 | Organization | Role | Period |
 | --- | --- | --- |
-| **Technonext Software Ltd** | Senior Software Engineer | Aug 2025 – Present |
+| **US-Bangla Airlines** | Senior Software Engineer | Aug 2025 – Present |
 | **Brain Station 23** | Software Engineer II | Nov 2020 – Jul 2025 |
 
-- **Technonext:** Core ride-sharing microservices for user and driver management and fare calculation, using Java, Spring Boot, Kafka, Redis and Cassandra.
+- **US-Bangla Airlines:** Core ride-sharing microservices for user and driver management and fare calculation, using Java, Spring Boot, Kafka, Redis and Cassandra.
 - **Brain Station 23:** Retail and corporate internet banking, the Khajna tax/VAT system, ABG Wallet, and banking deployment pipelines.
 
 More about my professional work—including Port You, ABBL, UCBL, Modhumoti Bank and CityTouch—is on my [portfolio](https://iabur.tech/#projects).
