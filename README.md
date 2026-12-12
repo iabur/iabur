@@ -14,11 +14,9 @@ I build Java and Spring Boot microservices for banking, financial services and r
 | --- | --- | --- |
 | **Technonext Software Ltd** | Senior Software Engineer | Aug 2025 – Present |
 | **Brain Station 23** | Software Engineer II | Nov 2020 – Jul 2025 |
-| **iXora Solution** | Junior Software Engineer | May 2019 – Mar 2020 |
 
 - **Technonext:** Core ride-sharing microservices for user and driver management and fare calculation, using Java, Spring Boot, Kafka, Redis and Cassandra.
 - **Brain Station 23:** Retail and corporate internet banking, the Khajna tax/VAT system, ABG Wallet, and banking deployment pipelines.
-- **iXora Solution:** Java/Spring backend features, REST APIs and relational database integrations.
 
 More about my professional work—including Port You, ABBL, UCBL, Modhumoti Bank and CityTouch—is on my [portfolio](https://iabur.tech/#projects).
 
